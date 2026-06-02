@@ -23,18 +23,18 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://us2026.github.io"
+url: "https://ua2026.github.io"
 
 github:
-  username: us2026 # change to your GitHub username
+  username: ua2026 # change to your GitHub username
 
 twitter:
-  username: twitter_us2026 # change to your Twitter username
+  username: twitter_ua2026 # change to your Twitter username
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: 管理员
+  name: ua2026
   email: system@20.us.ci # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
